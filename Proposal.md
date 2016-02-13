@@ -1,5 +1,7 @@
 # Proposal for Software Project
 
+This proposal gives an overview of our current plans for the software project. Please feel free to request changes to it; none of it is set in stone yet.
+
 ## Project Context
 
 Academic research into animal welfare, especially high-quality, quantitative research, is still relaitvely scarce, but research from areas as diverse as economics, sociology, psychology, marketing, medicine, history, political science, and even computer science can at times inform policy and priorities setting to advance animal welfare.
@@ -43,8 +45,33 @@ The team will meet every week at a set time as well as according to appointments
 
 The start of the project is planned for the start of the semester. The project is expected to take fourteen weeks to completion.
 
-1. Internal organization and deployment of a first runnable proof of concept to a staging server. (2 weeks.)
-2.
+1. Milestone (2 weeks):
+    1. internal organization,
+    1. preliminary interface design so frontend and backend development are decoupled,
+    2. development of a first runnable proof of concept,
+    3. deployment to a staging server, so the customer can observe our progress.
+2. Milestone (3 weeks):
+    2. frontend development using mock data,
+    3. database models in the backend,
+    4. API development on the controller layer,
+    5. merging of development stands by updating the interfaces.
+3. Milestone (3 weeks):
+    1. comparative research into search indices,
+    2. comparative research into keyword extraction,
+    3. continual indexation of primary storage,
+    4. enrichment with keyword data.
+4. Milestone (3 weeks):
+    1. polishing of frontend with real data,
+    2. improvement of keyword extraction by comparison to manual extractions,
+    3. improvement of search in response to internal QA,
+    4. implementation of extensive logging.
+5. Milestone (3 weeks):
+    1. beta test with external users,
+    2. analysis of logging data,
+    3. correction of errors and inefficiencies,
+    4. handoff to maintenance team if necessary.
+
+Depending on the number of intermediate presentations we will be held to hold, the boundaries between the milestones may move by a few days. The ensuing milestone will need to be completed faster to make up for the delay. Such fluctuations should be expected.
 
 ## Methods of Software Engineering
 
@@ -86,7 +113,7 @@ Once that is achieved, it needs to be indexed. Our team has some experience with
 
 The customer, Animal Charity Evaluators, is a nonprofit organization that is still highly money and talent constraint. Hence it will be valuable for us to divert as little of the staff‘s time as possible. Accordingly we will decide on the means of communication with them depending on the issue at hand, the options being email and VoIP calls since they are based abroad.
 
-The goal of our first milestone is to set up a staging server with a basic proof of concept running on it. Henceforth, we will continually deploy our latest development versions on this server where the customer can evaluate our progress and intervene in case of miscommunication.	
+The goal of our first milestone is to set up a staging server with a basic proof of concept running on it. Henceforth, we will continually deploy our latest development versions on this server where the customer can evaluate our progress and intervene in case of miscommunication.
 
 In our experience, the first discussions will be most crucial to establishing a shared understanding of our expectations for the project. As a result the need for extensive calls will probably decrease over time. Nonetheless it needs to be maintained to avoid the unknown unknowns of miscommunication.
 
@@ -104,7 +131,7 @@ The problem can be mitigated but delays are likely if it should manifest itself.
 
 The worst case is that the respective person either thinks that they can still catch up or pretends to think so, because then there is no hard cut off at which another person can take over their work and avoid the blocker scenario.
 
-Hence such hard cut offs need to be introduced and enforced. Our weekly meetings provide a space for us to share our progress, so all stories need to be specified such that they can be completed between meetings. If a team member fails to do so and cannot provide a commensurate explanation, the story will be opened for reassignment. It is unavoidable that this procedure will incur some delay, but it is minimal compared to the blocker scenario. 
+Hence such hard cut offs need to be introduced and enforced. Our weekly meetings provide a space for us to share our progress, so all stories need to be specified such that they can be completed between meetings. If a team member fails to do so and cannot provide a commensurate explanation, the story will be opened for reassignment. It is unavoidable that this procedure will incur some delay, but it is minimal compared to the blocker scenario.
 
 ## Grading
 
