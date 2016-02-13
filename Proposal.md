@@ -23,13 +23,21 @@ Naturally, all code needs to be documented and unit-tested so that it can be mai
 
 ## Project Team
 
+### Members
+
 The team is too be assembled. So far it consits of Denis Drescher, a master’s student of computer science with about six years of professional experience in full stack development in Python.
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
+### Roles
+
 One person in the team will be reserved for managerial tasks, including the specification of stories, scheduling of meetings with the customer and the assessors, communication with customer and assessors, and, if necessary, moderation of team discussions.
 
-The team will meet every week at a set time.
+Apart from the role of the team manager, the specialization of the developers within the project will deliberately be left fluid. Through Kanban, team members can select the tasks they would like to work on. The efficiency that comes with experience is here a good reason for a developer to stick to areas of the development that they are versed in, but experimentation and the gained value of information are a good reason for the same developer to engage in areas that are novel to them. We want to leave all members the option to engage in both.
+
+### Meetings
+
+The team will meet every week at a set time as well as according to appointments with the assessors.
 
 ## Milestones
 
@@ -47,3 +55,59 @@ We enjoy test-driven development (TDD) but are aware that it requires strong spe
 As a technical basis for the Kanban, we will experiment with the issue tracker of Bitbucket and fall back on Trello if the first should not suffice. Since we will use a Git repository hosted with Bitbucket for version control, the Bitbucket issue tracker may have some advantages over Trello.
 
 The source code of the project will be open source and we will put some emphasis on making it easy for other Python developers to contribute to the project in the long term.
+
+## Advanced Technologies
+
+### Generic Technologies
+
+Broadly, the project will consist of a web framework like Django to provide all the tools that will enable us to maintain a modular MVC architecture. The separation of concerns that comes with the orthogonality of the modules will be essential for us to work independently and minimize our communication overhead.
+
+The programmable API will be RESTful and will build upon the JSON standard, which is light in syntax and easy to use from a JavaScript frontend.
+
+As mentioned above, we will use Git for version control and Bitbucket for hosting and issue tracking.
+
+Buildout is a useful tool for keeping builds of the software – and thus, significantly, also depolyments – predictable. It is also easy to integrate with Django.
+
+The Gunicorn webserver works well with Django and provides high performance. While we will use an Nginx server as reverse proxy in front of Gunicorn for static file serving and possibly caching, Gunicorn will do the heavy lifting of serving the dynamic content.
+
+PostgreSQL will serve as our primary storage. It may be possible to integrate some indexation technologies tighly with PostgreSQL, but investigation and comparison of our options in this space will be part of our work, as detailed in the next subsection.
+
+### Specialized Technologies
+
+Some core features of the research library will require solutions from specialized fields of computer science. One of them is the planned keyword extraction.
+
+We have some superficial experience in the field of automatic summarization and in some general approaches and technologies in the space of computational linguistics, but comparing, employing, and tuning algorithms for keyword extraction will require much research and experimentation. If several approaches are feasible and similarly promising, we may even implement them in parallel to evaluate their respective performance over the course of the remaining weeks of development or even in A/B tests after the launch.
+
+Another cluster of specialized technologies are those necessary for the search. The text from the academic publications will need to be analyzed 	– that is tokenized and stemmed, possibly with a separate analysis of edge n-grams for an autosuggestion – in order to enable an advanced and user-friendly search over the documents.
+
+Once that is achieved, it needs to be indexed. Our team has some experience with the popular technology Elasticsearch, but for our use case a more lightweight solution may be more appropriate. The Python community maintains a few projects in this space that we will evaluate. Such a Python-based solution would also have the advantage over the Java-based Elasticsearch that it will be easier for the same developers that maintain our software to also maintain our search technology.
+
+## Customer Contact
+
+The customer, Animal Charity Evaluators, is a nonprofit organization that is still highly money and talent constraint. Hence it will be valuable for us to divert as little of the staff‘s time as possible. Accordingly we will decide on the means of communication with them depending on the issue at hand, the options being email and VoIP calls since they are based abroad.
+
+The goal of our first milestone is to set up a staging server with a basic proof of concept running on it. Henceforth, we will continually deploy our latest development versions on this server where the customer can evaluate our progress and intervene in case of miscommunication.	
+
+In our experience, the first discussions will be most crucial to establishing a shared understanding of our expectations for the project. As a result the need for extensive calls will probably decrease over time. Nonetheless it needs to be maintained to avoid the unknown unknowns of miscommunication.
+
+## Risk Management
+
+As mentioned above, regular communication with the customer, be it verbally or by them reviewing our progress, will be crucial in alleviating possible risks of miscommunication.
+
+If, against our current knowledge, extensive data cleaning may become necessary, we may face delays that can keep us from reaching our milestones in time. We expect this risk to be negligible as the data are manually annotated by the customer.
+
+Similarly, we expect some degree of research analysis with the goal of extracting key elements from academic publication that will allow us to evaluate the performance of our algorithms. If, however, this research analysis should turn out to require more time than expected to yield sufficient data, delays may again ensue. Here the solution will be decrease our quality standards to keep the schedule and leave it to the maintainers to perform further tuning.
+
+By far the gratest risk is that a team member finds that they signed up for too many courses or has some other reason not to perform up to par. This results in bottlenecks that retard our progress directly and can even become blockers when key parts of components remain unfinished and thus keep the whole team from progressing on the strucure that depends on the component.
+
+The problem can be mitigated but delays are likely if it should manifest itself. The mitigation strategy is the following:
+
+The worst case is that the respective person either thinks that they can still catch up or pretends to think so, because then there is no hard cut off at which another person can take over their work and avoid the blocker scenario.
+
+Hence such hard cut offs need to be introduced and enforced. Our weekly meetings provide a space for us to share our progress, so all stories need to be specified such that they can be completed between meetings. If a team member fails to do so and cannot provide a commensurate explanation, the story will be opened for reassignment. It is unavoidable that this procedure will incur some delay, but it is minimal compared to the blocker scenario. 
+
+## Grading
+
+One method of grading of software projects that we have had positive experiences with is that of a personalizable aggregate grade. Primarily the project as a whole is evaluated, but dependent on the individual contributions of team members, increases and decreases of this collective grade are possible if necessary.
+
+To facilitate the individual grading, one or two (as desired) presentations of the project, our progress, and our individual contributions will shed light on our individual as well as group performance.
