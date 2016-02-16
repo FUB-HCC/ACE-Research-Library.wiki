@@ -8,26 +8,29 @@ Academic research into animal welfare, especially high-quality, quantitative res
 
 The nonprofit organization Animal Charity Evaluators (ACE) is optimistic that the coming years will see an increase in high-quality targeted research into animal welfare, so now more than ever there is value in organizing the research such that other researchers and implementing parties – companies, foundations, nonprofits, and government offices among them – can efficiently gain an overview of it.
 
-Just such a repository of annotated research is being maintained by the organization and is publically accessible on its website. So far, however, it is but a list of links and abstracts organized into twelve broad categories. This form of organization is rapidly reaching its limits as the volume of research increases and the categorization aids readers less and less.
+Just such a repository of annotated research is being maintained by the organization and is publically accessible on its website. So far, however, it is but a list of links and abstracts organized into twelve broad categories. This form of organization is rapidly reaching its limits as the volume of research increases, the annotation detracts from the staff’s time, and the categorization aids readers less and less.
 
 ## Project Scope
 
 To remedy these limitations, a software is needed that provides:
 
-- a user-friendly interface for entering research papers into a database,
+- a user-friendly interface for the staff for entering research papers into a database that makes intelligent suggestions to the staff member,
 - a programmable API, so the database is agnostic to the frontend that queries it,
 - a sample frontend that allows access to the database from a website,
-- a search that can efficiently find words and phrases via an index of the linguistically analyzed body text of the research papers,
-- an automatic keyword or topic extraction that provides a more fine-grained alternative to the current categorization, and possibly
-- an interface to one or several other databases of open access research.
+- a search that can efficiently find words and phrases via an index of the linguistically analyzed body text of the research papers, and
+- an automatic keyword or topic extraction that provides a more fine-grained alternative to the current categorization and, in ideal cases, automates the keyword annotation.
 
-Naturally, all code needs to be documented and unit-tested so that it can be maintained in the long term by the customer, possibly with the assistance of some of the team members.
+Naturally, the API and all code needs to be documented and unit-tested so that it can be maintained in the long term by the customer, possibly with the assistance of some of the team members.
 
 ## Project Team
 
 ### Members
 
-The team is too be assembled. So far it consits of Denis Drescher, a master’s student of computer science with about six years of professional experience in full stack development in Python.
+The team is too be assembled. So far it consits of three people, who have signed up tentatively.
+
+- Denis Drescher, a master’s student of computer science with about six years of professional experience in full stack development in Python,
+- Christian Kaus, a master’s student of computer science with experience in Python and backend development in Java, and
+- Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist.
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
@@ -47,21 +50,23 @@ The start of the project is planned for the start of the semester. The project i
 
 1. Milestone (2 weeks):
     1. internal organization,
-    1. preliminary interface design so frontend and backend development are decoupled,
-    2. development of a first runnable proof of concept,
-    3. deployment to a staging server, so the customer can observe our progress.
+    2. preliminary interface design so frontend and backend development are decoupled,
+    3. development of a first runnable proof of concept,
+    4. deployment to a staging server, so the customer can observe our progress.
 2. Milestone (3 weeks):
-    2. frontend development using mock data,
-    3. database models in the backend,
-    4. API development on the controller layer,
-    5. merging of development stands by updating the interfaces.
+    1. frontend development using mock data,
+    2. database models in the backend,
+    3. API development on the controller layer,
+    4. merging of development stands by updating the interfaces.
 3. Milestone (3 weeks):
     1. comparative research into search indices,
     2. comparative research into keyword extraction,
     3. continual indexation of primary storage,
-    4. enrichment with keyword data.
+    4. enrichment with keyword data,
+    5. design of administrative interface.
 4. Milestone (3 weeks):
     1. polishing of frontend with real data,
+    2. polishing of administrative interface,
     2. improvement of keyword extraction by comparison to manual extractions,
     3. improvement of search in response to internal QA,
     4. implementation of extensive logging.
