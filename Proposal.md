@@ -4,11 +4,11 @@ This proposal gives an overview of our current plans for the software project. P
 
 ## Project Context
 
-Academic research into animal welfare, especially high-quality, quantitative research, is still relaitvely scarce, but research from areas as diverse as economics, sociology, psychology, marketing, medicine, history, political science, and even computer science can at times inform policy and priorities setting to advance animal welfare.
+Academic research into animal welfare, especially high-quality, quantitative research, is still relatively scarce, but research from areas as diverse as economics, sociology, psychology, marketing, medicine, history, political science, and even computer science can at times inform policy and priorities setting to advance animal welfare.
 
 The nonprofit organization Animal Charity Evaluators (ACE) is optimistic that the coming years will see an increase in high-quality targeted research into animal welfare, so now more than ever there is value in organizing the research such that other researchers and implementing parties – companies, foundations, nonprofits, and government offices among them – can efficiently gain an overview of it.
 
-Just such a repository of annotated research is being maintained by the organization and is publically accessible on its website. So far, however, it is but a list of links and abstracts organized into twelve broad categories. This form of organization is rapidly reaching its limits as the volume of research increases, the annotation detracts from the staff’s time, and the categorization aids readers less and less.
+Just such a repository of annotated research is being maintained by the organization and is publicly accessible on its website. So far, however, it is but a list of links and abstracts organized into twelve broad categories. This form of organization is rapidly reaching its limits as the volume of research increases, the annotation detracts from the staff’s time, and the categorization aids readers less and less.
 
 ## Project Scope
 
@@ -26,11 +26,13 @@ Naturally, the API and all code needs to be documented and unit-tested so that i
 
 ### Members
 
-The team is too be assembled. So far it consits of three people, who have signed up tentatively.
+The team is being assembled. So far it consists of five people, who have signed up tentatively:
 
 - Denis Drescher, a master’s student of computer science with about six years of professional experience in full stack development in Python,
-- Christian Kaus, a master’s student of computer science with experience in Python and backend development in Java, and
-- Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist.
+- Christian Kaus, a master’s student of computer science with experience in Python and backend development in Java,
+- Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist,
+- Pierre-Antoine Rault, a backend developer, and
+- Maximilian Göhner, a student of biology and computer science with knowledge of backend development in Python.
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
@@ -46,7 +48,9 @@ The team will meet every week at a set time as well as according to appointments
 
 ## Milestones
 
-The start of the project is planned for the start of the semester. The project is expected to take fourteen weeks to completion.
+The start of the project is planned for the start of the semester, and the project is expected to take fourteen weeks to completion. These weeks are grouped into five milestones consisting of one to three iterations. In each iteration, a new feature of the deliverable will pass our internal QA and will then be presented to the customer for assessment. If either of these steps turns up flaws in implementation or specification, the feature will be revised accordingly.
+
+Preliminary discussions with the customer have yielded a draft specification that can be grouped into milestones as follows. These can change if our communication with the customer reveals misunderstandings in the requirement analysis or if the customer’s needs change.
 
 1. Milestone (2 weeks):
     1. internal organization,
@@ -80,11 +84,13 @@ Depending on the number of intermediate presentations we will be held to hold, t
 
 ## Methods of Software Engineering
 
-For our internal organization we will pursue a lean approach by using Kanban as a basis and building on top of it if necessary (e.g., if we find that we have need for sprints). The team member that has assumed responsibility of the organization will maintain the strucure of our Kanban board and create stories that the developers can pull and complete. The pull methodology is an important part of the Kanban workflow.
+For our internal organization we will pursue a lean approach by using Kanban as a basis and building on top of it if necessary (e.g., if we find that we have need for sprints). The team member that has assumed responsibility of the organization will maintain the structure of our Kanban board and create stories that the developers can pull and complete. The pull methodology is an important part of the Kanban workflow.
 
 We enjoy test-driven development (TDD) but are aware that it requires strong specification. In many cases completion of the stories will require some measure of prototyping before the specification can even be codified. In such cases we will not enforce TDD lest the tests need to be rewritten with every change to the specification draft.
 
 As a technical basis for the Kanban, we will experiment with the issue tracker of Bitbucket and fall back on Trello if the first should not suffice. Since we will use a Git repository hosted with Bitbucket for version control, the Bitbucket issue tracker may have some advantages over Trello.
+
+The customer will of course inform our requirement analysis as it is refined with every iteration, but they will also receive access to our coordination systems so that they can view our low-level specifications to spot possible misunderstandings we are unaware of.
 
 The source code of the project will be open source and we will put some emphasis on making it easy for other Python developers to contribute to the project in the long term.
 
@@ -92,27 +98,27 @@ The source code of the project will be open source and we will put some emphasis
 
 ### Generic Technologies
 
-Broadly, the project will consist of a web framework like Django to provide all the tools that will enable us to maintain a modular MVC architecture. The separation of concerns that comes with the orthogonality of the modules will be essential for us to work independently and minimize our communication overhead.
+Broadly, the project will consist of a **Python** web framework such as **Django** to provide all the tools that will enable us to maintain a modular **MVC architecture**. The separation of concerns that comes with the orthogonality of the modules will be essential for us to work independently and minimize our communication overhead.
 
-The programmable API will be RESTful and will build upon the JSON standard, which is light in syntax and easy to use from a JavaScript frontend.
+The programmable API will be **RESTful** and will build upon the **JSON standard**, which is light in syntax and easy to use from a JavaScript frontend.
 
-As mentioned above, we will use Git for version control and Bitbucket for hosting and issue tracking.
+As mentioned above, we will use **Git** for version control and Bitbucket for hosting and issue tracking.
 
-Buildout is a useful tool for keeping builds of the software – and thus, significantly, also depolyments – predictable. It is also easy to integrate with Django.
+**Buildout** is a useful tool for keeping builds of the software – and thus, significantly, also deployments – predictable. It is also easy to integrate with Django.
 
-The Gunicorn webserver works well with Django and provides high performance. While we will use an Nginx server as reverse proxy in front of Gunicorn for static file serving and possibly caching, Gunicorn will do the heavy lifting of serving the dynamic content.
+The **Gunicorn** webserver works well with Django and provides high performance. While we will use an **Nginx** server as reverse proxy in front of Gunicorn for static file serving and possibly caching, Gunicorn will do the heavy lifting of serving the dynamic content.
 
-PostgreSQL will serve as our primary storage. It may be possible to integrate some indexation technologies tighly with PostgreSQL, but investigation and comparison of our options in this space will be part of our work, as detailed in the next subsection.
+**PostgreSQL** will serve as our primary storage. It may be possible to integrate some indexation technologies tighly with PostgreSQL, but investigation and comparison of our options in this space will be part of our work, as detailed in the next subsection.
 
 ### Specialized Technologies
 
-Some core features of the research library will require solutions from specialized fields of computer science. One of them is the planned keyword extraction.
+Some core features of the research library will require solutions from specialized fields of computer science. One of them is the planned **automatic keyword extraction**.
 
-We have some superficial experience in the field of automatic summarization and in some general approaches and technologies in the space of computational linguistics, but comparing, employing, and tuning algorithms for keyword extraction will require much research and experimentation. If several approaches are feasible and similarly promising, we may even implement them in parallel to evaluate their respective performance over the course of the remaining weeks of development or even in A/B tests after the launch.
+We have some superficial experience in the field of automatic summarization and in some general approaches and technologies in the space of **computational linguistics**, but comparing, employing, and tuning algorithms for keyword extraction will require much research and experimentation. If several approaches are feasible and similarly promising, we may even implement them in parallel to evaluate their respective performance over the course of the remaining weeks of development or even in A/B tests after the launch.
 
-Another cluster of specialized technologies are those necessary for the search. The text from the academic publications will need to be analyzed 	– that is tokenized and stemmed, possibly with a separate analysis of edge n-grams for an autosuggestion – in order to enable an advanced and user-friendly search over the documents.
+Another cluster of specialized technologies are those necessary for the **search**. The text from the academic publications will need to be analyzed – that is **tokenized and stemmed**, possibly with **boosting** and a separate analysis of **edge n-grams for typeahead autosuggestion** – in order to enable an advanced and user-friendly search over the documents.
 
-Once that is achieved, it needs to be indexed. Our team has some experience with the popular technology Elasticsearch, but for our use case a more lightweight solution may be more appropriate. The Python community maintains a few projects in this space that we will evaluate. Such a Python-based solution would also have the advantage over the Java-based Elasticsearch that it will be easier for the same developers that maintain our software to also maintain our search technology.
+Once that is achieved, it needs to be indexed. Our team has some experience with the popular technology Elasticsearch, but for our use case a more lightweight solution such as **Whoosh** or **PostgreSQL full text search** may be more appropriate. The Python community maintains several more projects in this space that we will evaluate. Such a Python-based solution would also have the advantage over the Java-based Elasticsearch that it will be easier for the same developers that maintain our software to also maintain our search technology.
 
 ## Customer Contact
 
@@ -120,7 +126,7 @@ The customer, Animal Charity Evaluators, is a nonprofit organization that is sti
 
 The goal of our first milestone is to set up a staging server with a basic proof of concept running on it. Henceforth, we will continually deploy our latest development versions on this server where the customer can evaluate our progress and intervene in case of miscommunication.
 
-In our experience, the first discussions will be most crucial to establishing a shared understanding of our expectations for the project. As a result the need for extensive calls will probably decrease over time. Nonetheless it needs to be maintained to avoid the unknown unknowns of miscommunication.
+In our experience, the first discussions will be most crucial to establishing a shared understanding of our expectations for the project. As a result the need for extensive calls will probably decrease over time. Nonetheless we will maintain a regular schedule for customer feedback – with each iteration – to avoid the unknown unknowns of miscommunication.
 
 ## Risk Management
 
@@ -130,7 +136,7 @@ If, against our current knowledge, extensive data cleaning may become necessary,
 
 Similarly, we expect some degree of research analysis with the goal of extracting key elements from academic publication that will allow us to evaluate the performance of our algorithms. If, however, this research analysis should turn out to require more time than expected to yield sufficient data, delays may again ensue. Here the solution will be decrease our quality standards to keep the schedule and leave it to the maintainers to perform further tuning.
 
-By far the gratest risk is that a team member finds that they signed up for too many courses or has some other reason not to perform up to par. This results in bottlenecks that retard our progress directly and can even become blockers when key parts of components remain unfinished and thus keep the whole team from progressing on the strucure that depends on the component.
+By far the greatest risk is that a team member finds that they signed up for too many courses or has some other reason not to perform up to par. This results in bottlenecks that retard our progress directly and can even become blockers when key parts of components remain unfinished and thus keep the whole team from progressing on the structure that depends on the component.
 
 The problem can be mitigated but delays are likely if it should manifest itself. The mitigation strategy is the following:
 
