@@ -20,7 +20,40 @@ To remedy these limitations, a software is needed that provides:
 - a search that can efficiently find words and phrases via an index of the linguistically analyzed body text of the research papers, and
 - an automatic keyword or topic extraction that provides a more fine-grained alternative to the current categorization and, in ideal cases, automates the keyword annotation.
 
-Naturally, the API and all code needs to be documented and unit-tested so that it can be maintained in the long term by the customer, possibly with the assistance of some of the team members.
+Naturally, the API and all code needs to be documented and unit-tested so that it can be maintained in the long term by the customer, possibly with the assistance of some of the team members. In addition, the project will be open source and hosted on a site such as Bitbucket where the community can contribute pull requests.
+
+## Novelty / Existing Resources
+
+In the early stages of the project we need to evaluate to what degree existing solutions can be integrated into the project. Two ways come to mind in which a third-party cloud-based reference manager could be useful:
+
+1. it may provide a user-friendly interface for the customer to enter new research into the database, and
+2. it may provide search and keyword extraction on a level that is sufficient for the customer.
+
+If such a software has an API through which our software can access its database, then we could integrate it with the project, but it will be important to make trade-offs: Integrating it may be as work-intensive as creating and integrating a simpler component built by us within the same framework, and we also incur an external dependency – we need to be sure that the service will continue to be available and will not raise in price. Moreover, if it provides some functionality but not all functionality our customer needs, we may have to create our own backend anyway, and our customer would have to touch both for every entry, which surely would not be advisable.
+
+Possible advantages may be:
+
+1. access to metadata curated by other users,
+2. autosuggestion of metadata based on URL, DOI, or ISBN,
+3. automatic extraction of metadata and content from documents or web pages, and
+4. full-text search across the curated literature list.
+
+A shallow review of the technologies listed in the Wikipedia article “[Comparison of reference management software](https://en.wikipedia.org/wiki/Comparison_of_reference_management_software)” suggests a few solutions to test out. Some examples:
+
+- Aigaion: Self-hosted, probably unmaintained
+- BibBase: No data entry or search, either no API or undocumented
+- BibSonomy: API, curated data, limited search, no automatic extraction
+- CiteULike: Limited API, search, curated data, no automatic extraction
+- colwiz: No API, curated data, search, no automatic extraction
+- Mendeley: API, curated data, no search, automatic extraction only for PDFs
+- refbase: Self-hosted, different technology stack, search, no curated data, no automatic extraction
+- Zotero: API, search, curated data, no automatic extraction
+
+Especially BibSonomy, Mendeley, and Zotero deserve further investigation (if colwiz provided and API it would be very promising too). All three would provide the advantage of curated data, Mendeley provides automatic extraction from PDF documents but not web pages, and Zotero is the only solution that provides a suitable search. Integrating autosuggestion via an API such as that of EasyBib is probably not hard, so the advantages of using any of these services may not outweigh the problems mentioned above, but we will review this assessment as a group as part of the project.
+
+There seems to be only one related app for Django, [django-tailordev-biblio](https://pypi.python.org/pypi/django-tailordev-biblio), and it does not seem to provide the features that would be interesting to our customer.
+
+On this basis the rest of the proposal in its current state will assume that we use none of these third-party products in our project, but we may choose to revise this decision as we discover new evidence.
 
 ## Project Team
 
@@ -29,10 +62,11 @@ Naturally, the API and all code needs to be documented and unit-tested so that i
 The team is being assembled. So far it consists of five people, who have signed up tentatively:
 
 - Denis Drescher, a master’s student of computer science with about six years of professional experience in full stack development in Python,
-- Christian Kaus, a master’s student of computer science with experience in Python and backend development in Java,
+- Amelie Froessl, a bachelor’s student of computer science,
+- Maximilian Göhner, a student of biology and computer science with knowledge of backend development in Python,
 - Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist,
-- Pierre-Antoine Rault, a backend developer, and
-- Maximilian Göhner, a student of biology and computer science with knowledge of backend development in Python.
+- Christian Kaus, a master’s student of computer science with experience in Python and backend development in Java, and
+- Pierre-Antoine Rault, a backend developer.
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
@@ -54,9 +88,10 @@ Preliminary discussions with the customer have yielded a draft specification tha
 
 1. Milestone (2 weeks):
     1. internal organization,
-    2. preliminary interface design so frontend and backend development are decoupled,
-    3. development of a first runnable proof of concept,
-    4. deployment to a staging server, so the customer can observe our progress.
+    2. technology decisions,
+    3. preliminary interface design so frontend and backend development are decoupled,
+    4. development of a first runnable version,
+    5. deployment to a staging server, so the customer can observe our progress.
 2. Milestone (3 weeks):
     1. frontend development using mock data,
     2. database models in the backend,
