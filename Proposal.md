@@ -65,7 +65,6 @@ The team is being assembled. So far it consists of five people, who have signed 
 - Amelie Froessl, a bachelor’s student of computer science,
 - Maximilian Göhner, a student of biology and computer science with knowledge of backend development in Python,
 - Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist,
-- Christian Kaus, a master’s student of computer science with experience in Python and backend development in Java, and
 - Pierre-Antoine Rault, a backend developer.
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
