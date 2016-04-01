@@ -14,10 +14,11 @@ Just such a repository of annotated research is being maintained by the organiza
 
 To remedy these limitations, a software is needed that provides:
 
-- a user-friendly interface for the staff for entering research papers into a database that makes intelligent suggestions to the staff member,
+- a user-friendly interface for the staff for entering research papers into a database that suggests meta data to the staff member based on some that was already entered,
+- optionally, Neonion as an alternative input method,
 - a programmable API, so the database is agnostic to the frontend that queries it,
 - a sample frontend that allows access to the database from a website,
-- a search that can efficiently find words and phrases via an index of the linguistically analyzed body text of the research papers, and
+- a full-text search that can efficiently find words and phrases via an index of the linguistically analyzed body text of the research papers, and
 - an automatic keyword or topic extraction that provides a more fine-grained alternative to the current categorization and, in ideal cases, automates the keyword annotation.
 
 Naturally, the API and all code needs to be documented and unit-tested so that it can be maintained in the long term by the customer, possibly with the assistance of some of the team members. In addition, the project will be open source and hosted on a site such as Bitbucket where the community can contribute pull requests.
@@ -49,9 +50,9 @@ A shallow review of the technologies listed in the Wikipedia article “[Compari
 - refbase: Self-hosted, different technology stack, search, no curated data, no automatic extraction
 - Zotero: API, search, curated data, no automatic extraction
 
-Especially BibSonomy, Mendeley, and Zotero deserve further investigation (if colwiz provided and API it would be very promising too). All three would provide the advantage of curated data, Mendeley provides automatic extraction from PDF documents but not web pages, and Zotero is the only solution that provides a suitable search. Integrating autosuggestion via an API such as that of EasyBib is probably not hard, so the advantages of using any of these services may not outweigh the problems mentioned above, but we will review this assessment as a group as part of the project.
+Especially BibSonomy, Mendeley, and Zotero deserve further investigation (if colwiz provided and API it would be very promising too). All three would provide the advantage of curated data, Mendeley provides automatic extraction from PDF documents but not web pages, and Zotero is the only solution that provides a suitable search. There seems to be only one related app for Django, [django-tailordev-biblio](https://pypi.python.org/pypi/django-tailordev-biblio), and it does not seem to provide the features that would be interesting to our customer.
 
-There seems to be only one related app for Django, [django-tailordev-biblio](https://pypi.python.org/pypi/django-tailordev-biblio), and it does not seem to provide the features that would be interesting to our customer.
+Integrating autosuggestion via an API such as that of EasyBib is probably not hard, so our prior is that the advantages of using any of these services will not outweigh the problems mentioned above, but we will review this assessment as a group as part of the project.
 
 On this basis the rest of the proposal in its current state will assume that we use none of these third-party products in our project, but we may choose to revise this decision as we discover new evidence.
 
@@ -66,6 +67,7 @@ The team is being assembled. So far it consists of five people, who have signed 
 - Maximilian Göhner, a student of biology and computer science with knowledge of backend development in Python,
 - Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist,
 - Taras Kolba, bachelor’s student of computer science with experience in Django and AngularJS development,
+- Justus Pfannschmidt, a bachelor’s student of philosophy and computer science with knowledge of Python,
 - Pierre-Antoine Rault, a backend developer.
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
@@ -108,10 +110,10 @@ Preliminary discussions with the customer have yielded a draft specification tha
     2. polishing of administrative interface,
     2. improvement of keyword extraction by comparison to manual extractions,
     3. improvement of search in response to internal QA,
-    4. implementation of extensive logging.
+    4. integration of a clickstream analysis tool.
 5. Milestone (3 weeks):
     1. beta test with external users,
-    2. analysis of logging data,
+    2. analysis of clickstream data,
     3. correction of errors and inefficiencies,
     4. handoff to maintenance team if necessary.
 
