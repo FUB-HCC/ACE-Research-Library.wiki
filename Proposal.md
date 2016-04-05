@@ -1,18 +1,30 @@
-# Proposal for Software Project
+# Proposal for the ACE Research Library
 
 This proposal gives an overview of our current plans for the software project. Please feel free to request changes to it; none of it is set in stone yet.
 
-## Project Context
+## Project Summary
 
 Academic research into animal welfare, especially high-quality, quantitative research, is still relatively scarce, but research from areas as diverse as economics, sociology, psychology, marketing, medicine, history, political science, and even computer science can at times inform policy and priorities setting to advance animal welfare.
 
-The nonprofit organization Animal Charity Evaluators (ACE) is optimistic that the coming years will see an increase in high-quality targeted research into animal welfare, so now more than ever there is value in organizing the research such that other researchers and implementing parties – companies, foundations, nonprofits, and government offices among them – can efficiently gain an overview of it.
+The nonprofit organization Animal Charity Evaluators (ACE) is optimistic that the coming years will see an increase in high-quality targeted research into animal welfare, so now more than ever there is value in collecting, pruning, and organizing the research such that other researchers and implementing parties – companies, foundations, nonprofits, and government offices among them – can quickly gain an overview of it.
 
 Just such a repository of annotated research is being maintained by the organization and is publicly accessible on its website. So far, however, it is but a list of links and abstracts organized into twelve broad categories. This form of organization is rapidly reaching its limits as the volume of research increases, the annotation detracts from the staff’s time, and the categorization aids readers less and less.
 
+The goal of the ACE Research Library project is to provide ACE with an interface that aids the staff in entering new articles and papers and to provide the visitors of ACE’s website with powerful search and drilldown mechanisms. The software will be open source and agnostic of the user so that it can be used by anyone with similar requirements on their data organization.
+
+## Status Quo of Annotation
+
+Currently the annotation process is as follows:
+
+1. every researcher informally notes interesting papers they come across,
+2. periodically a researcher or intern aggregates these notes, including summaries and bibliographical information, and puts them into a spreadsheet, and
+3. either the same person or someone from ACE’s communications team then transfers the new entries to the website.
+
+The new ACE Research Library will greatly simplify the second step, make the third step obsolete, and, outside the scope of the annotation, provide a more powerful interface to the visitors.
+
 ## Project Scope
 
-To remedy these limitations, a software is needed that provides:
+In detail, the software needs to provide:
 
 - a user-friendly interface for the staff for entering research papers into a database that suggests meta data to the staff member based on some that was already entered,
 - optionally, Neonion as an alternative input method,
@@ -91,12 +103,12 @@ Preliminary discussions with the customer have yielded a draft specification tha
 1. Milestone (2 weeks):
     1. internal organization,
     2. technology decisions,
-    3. preliminary interface design so frontend and backend development are decoupled,
+    3. preliminary interface design, so search frontend and admin interface development are decoupled,
     4. development of a first runnable version,
     5. deployment to a staging server, so the customer can observe our progress.
 2. Milestone (3 weeks):
-    1. frontend development using mock data,
-    2. database models in the backend,
+    1. seach frontend development using mock data,
+    2. database models for the admin interface,
     3. API development on the controller layer,
     4. merging of development stands by updating the interfaces.
 3. Milestone (3 weeks):
@@ -106,7 +118,7 @@ Preliminary discussions with the customer have yielded a draft specification tha
     4. enrichment with keyword data,
     5. design of administrative interface.
 4. Milestone (3 weeks):
-    1. polishing of frontend with real data,
+    1. polishing of search frontend with real data,
     2. polishing of administrative interface,
     2. improvement of keyword extraction by comparison to manual extractions,
     3. improvement of search in response to internal QA,
@@ -155,7 +167,7 @@ We have some superficial experience in the field of automatic summarization and 
 
 Another cluster of specialized technologies are those necessary for the **search**. The text from the academic publications will need to be analyzed – that is **tokenized and stemmed**, possibly with **boosting** and a separate analysis of **edge n-grams for typeahead autosuggestion** – in order to enable an advanced and user-friendly search over the documents.
 
-Once that is achieved, it needs to be indexed. Our team has some experience with the popular technology Elasticsearch, but for our use case a more lightweight solution such as **Whoosh** or **PostgreSQL full text search** may be more appropriate. The Python community maintains several more projects in this space that we will evaluate. Such a Python-based solution would also have the advantage over the Java-based Elasticsearch that it will be easier for the same developers that maintain our software to also maintain our search technology.
+Once that is achieved, it needs to be indexed. Our team has some experience with the popular technology **Elasticsearch**, and because an Elasticsearch server is already part of the Neonion project, it is probably easy to use that one. Alternatives are **Whoosh** and **PostgreSQL full text search**. The Python-based solutions would have the advantage over the Java-based Elasticsearch that it would be easier for the same developers that maintain our software to also maintain our search technology.
 
 ## Customer Contact
 
