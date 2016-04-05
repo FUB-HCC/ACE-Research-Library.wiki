@@ -74,13 +74,15 @@ On this basis the rest of the proposal in its current state will assume that we 
 
 The team is being assembled. So far it consists of five people, who have signed up tentatively:
 
-- Denis Drescher, a master’s student of computer science with about six years of professional experience in full stack development in Python,
-- Amelie Froessl, a bachelor’s student of computer science,
-- Maximilian Göhner, a student of biology and computer science with knowledge of backend development in Python,
-- Benjamin Kahl, a student of computer science with experience in Python and ambitions as software project generalist,
-- Taras Kolba, bachelor’s student of computer science with experience in Django and AngularJS development,
-- Justus Pfannschmidt, a bachelor’s student of philosophy and computer science with knowledge of Python,
-- Pierre-Antoine Rault, a backend developer.
+Name                 | Degree&nbsp;Course                 | Roles        | Comment
+-------------------- | ---------------------------------- | ------------ | -------
+Denis&nbsp;Drescher       | Master of CS                  | Software&nbsp;architect, customer&nbsp;contact | Has about six years of professional experience in full stack development in Python
+Amelie&nbsp;Froessl       | Bachelor of CS                | Flexible     |
+Maximilian&nbsp;Göhner    | Master of Biology and CS      | Team manager | Experience with backend development in Python
+Benjamin&nbsp;Kahl        | Bachelor of CS                | Flexible     | General Python experience
+Taras&nbsp;Kolba          | Bachelor of CS                | Flexible     | Experience in Django and AngularJS development
+Justus&nbsp;Pfannschmidt  | Bachelor of philosophy and CS | Flexible     | General Python experience
+Pierre‑Antoine&nbsp;Rault |                               | Flexible     | Experience in backend development
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
