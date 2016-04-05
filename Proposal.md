@@ -74,15 +74,15 @@ On this basis the rest of the proposal in its current state will assume that we 
 
 The team is being assembled. So far it consists of five people, who have signed up tentatively:
 
-Name                 | Degree&nbsp;Course                 | Roles        | Comment
+Name                 | Degree Course                 | Roles        | Comment
 -------------------- | ---------------------------------- | ------------ | -------
-Denis&nbsp;Drescher       | Master of CS                  | Software&nbsp;architect, customer&nbsp;contact | Has about six years of professional experience in full stack development in Python
-Amelie&nbsp;Froessl       | Bachelor of CS                | Flexible     |
-Maximilian&nbsp;Göhner    | Master of Biology and CS      | Team manager | Experience with backend development in Python
-Benjamin&nbsp;Kahl        | Bachelor of CS                | Flexible     | General Python experience
-Taras&nbsp;Kolba          | Bachelor of CS                | Flexible     | Experience in Django and AngularJS development
-Justus&nbsp;Pfannschmidt  | Bachelor of philosophy and CS | Flexible     | General Python experience
-Pierre‑Antoine&nbsp;Rault |                               | Flexible     | Experience in backend development
+Denis Drescher       | Master of CS                  | Software architect, customer contact | Has about six years of professional experience in full stack development in Python
+Amelie Froessl       | Bachelor of CS                | Flexible     |
+Maximilian Göhner    | Master of Biology and CS      | Team manager | Experience with backend development in Python
+Benjamin Kahl        | Bachelor of CS                | Flexible     | General Python experience
+Taras Kolba          | Bachelor of CS                | Flexible     | Experience in Django and AngularJS development
+Justus Pfannschmidt  | Bachelor of philosophy and CS | Flexible     | General Python experience
+Pierre‑Antoine Rault |                               | Flexible     | Experience in backend development
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
