@@ -76,9 +76,10 @@ The team is being assembled. So far it consists of five people, who have signed 
 
 Name                 | Degree Course                 | Roles        | Comment
 -------------------- | ---------------------------------- | ------------ | -------
-Denis Drescher       | Master of CS                  | Software architect, customer contact | Has about six years of professional experience in full stack development in Python
+Dominik Bechinie     | Master of math and CS         | Flexible     |
+Denis Drescher       | Master of CS                  | Software architect, customer contact | Six years of professional experience in full stack development in Python
 Amelie Froessl       | Bachelor of CS                | Flexible     |
-Maximilian Göhner    | Master of Biology and CS      | Team manager | Experience with backend development in Python
+Maximilian Göhner    | Master of biology and CS      | Team manager | Experience with backend development in Python
 Benjamin Kahl        | Bachelor of CS                | Flexible     | General Python experience
 Taras Kolba          | Bachelor of CS                | Flexible     | Experience in Django and AngularJS development
 Justus Pfannschmidt  | Bachelor of philosophy and CS | Flexible     | General Python experience
