@@ -81,8 +81,7 @@ Denis Drescher       | Master of CS                  | Software architect, custo
 Maximilian Göhner    | Master of biology and CS      | Team manager | Experience with backend development in Python
 Benjamin Kahl        | Bachelor of CS                | Flexible     | General Python experience
 Taras Kolba          | Bachelor of CS                | Flexible     | Experience in Django and AngularJS development
-Justus Pfannschmidt  | Bachelor of philosophy and CS | Flexible     | General Python experience
-Pierre‑Antoine Rault |                               | Flexible     | Experience in backend development
+
 
 More members are to be recruited via the Spline and computer science mailing lists of the university.
 
@@ -103,16 +102,16 @@ The start of the project is planned for the start of the semester, and the proje
 Preliminary discussions with the customer have yielded a draft specification that can be grouped into milestones as follows. These can change if our communication with the customer reveals misunderstandings in the requirement analysis or if the customer’s needs change.
 
 1. Milestone (2 weeks, 2016-04-21 to 2016-05-05):
-    1. internal organization,
-    2. technology decisions,
-    3. preliminary interface design, so search frontend and admin interface development are decoupled,
-    4. development of a first runnable version,
+    1. ✓ internal organization,
+    2. ✓ technology decisions,
+    3. ✓ preliminary interface design, so search frontend and admin interface development are decoupled,
+    4. ✓ development of a first runnable version,
     5. deployment to a staging server, so the customer can observe our progress.
 2. Milestone (3 weeks, to 2016-05-26): 
-    1. seach frontend development using mock data,
-    2. database models for the admin interface,
-    3. API development on the controller layer,
-    4. merging of development stands by updating the interfaces.
+    1. ✓ seach frontend development using mock data,
+    2. ✓ database models for the admin interface,
+    3. ✓ API development on the controller layer,
+    4. ✓ merging of development stands by updating the interfaces.
 3. Milestone (3 weeks, to 2016-06-16):
     1. comparative research into search indices,
     2. comparative research into keyword extraction,
