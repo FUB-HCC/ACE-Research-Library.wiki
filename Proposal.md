@@ -102,34 +102,37 @@ The start of the project is planned for the start of the semester, and the proje
 
 Preliminary discussions with the customer have yielded a draft specification that can be grouped into milestones as follows. These can change if our communication with the customer reveals misunderstandings in the requirement analysis or if the customer’s needs change.
 
-1. Milestone (2 weeks):
+1. Milestone (2 weeks, 2016-04-21 to 2016-05-05):
     1. internal organization,
     2. technology decisions,
     3. preliminary interface design, so search frontend and admin interface development are decoupled,
     4. development of a first runnable version,
     5. deployment to a staging server, so the customer can observe our progress.
-2. Milestone (3 weeks):
+2. Milestone (3 weeks, to 2016-05-26): 
     1. seach frontend development using mock data,
     2. database models for the admin interface,
     3. API development on the controller layer,
     4. merging of development stands by updating the interfaces.
-3. Milestone (3 weeks):
+3. Milestone (3 weeks, to 2016-06-16):
     1. comparative research into search indices,
     2. comparative research into keyword extraction,
     3. continual indexation of primary storage,
     4. enrichment with keyword data,
     5. design of administrative interface.
-4. Milestone (3 weeks):
+4. Milestone (3 weeks, to 2016-07-07):
     1. polishing of search frontend with real data,
     2. polishing of administrative interface,
     2. improvement of keyword extraction by comparison to manual extractions,
     3. improvement of search in response to internal QA,
     4. integration of a clickstream analysis tool.
-5. Milestone (3 weeks):
+5. Milestone (3 weeks, to 2016-07-28):
     1. beta test with external users,
     2. analysis of clickstream data,
     3. correction of errors and inefficiencies,
     4. handoff to maintenance team if necessary.
+
+Mid-term presentation: nA
+Final presentation: probably 2016-07-29
 
 Depending on the number of intermediate presentations we will be held to hold, the boundaries between the milestones may move by a few days. The ensuing milestone will need to be completed faster to make up for the delay. Such fluctuations should be expected.
 
