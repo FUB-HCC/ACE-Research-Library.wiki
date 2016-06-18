@@ -115,7 +115,7 @@ Preliminary discussions with the customer have yielded a draft specification tha
 3. Milestone (3 weeks, to 2016-06-16):
     1. ✓ comparative research into search indices,
     2. ✓ comparative research into keyword extraction,
-    3. continual indexation of primary storage,
+    3. ✓ continual indexation of primary storage,
     4. ✓ enrichment with keyword data,
     5. ✓ design of administrative interface.
 4. Milestone (3 weeks, to 2016-07-07):
