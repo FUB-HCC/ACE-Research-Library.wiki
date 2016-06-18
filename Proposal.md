@@ -106,18 +106,18 @@ Preliminary discussions with the customer have yielded a draft specification tha
     2. ✓ technology decisions,
     3. ✓ preliminary interface design, so search frontend and admin interface development are decoupled,
     4. ✓ development of a first runnable version,
-    5. deployment to a staging server, so the customer can observe our progress.
+    5. ✓ deployment to a staging server, so the customer can observe our progress.
 2. Milestone (3 weeks, to 2016-05-26): 
     1. ✓ seach frontend development using mock data,
     2. ✓ database models for the admin interface,
     3. ✓ API development on the controller layer,
     4. ✓ merging of development stands by updating the interfaces.
 3. Milestone (3 weeks, to 2016-06-16):
-    1. comparative research into search indices,
-    2. comparative research into keyword extraction,
+    1. ✓ comparative research into search indices,
+    2. ✓ comparative research into keyword extraction,
     3. continual indexation of primary storage,
-    4. enrichment with keyword data,
-    5. design of administrative interface.
+    4. ✓ enrichment with keyword data,
+    5. ✓ design of administrative interface.
 4. Milestone (3 weeks, to 2016-07-07):
     1. polishing of search frontend with real data,
     2. polishing of administrative interface,
