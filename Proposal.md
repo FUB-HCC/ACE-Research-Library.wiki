@@ -119,19 +119,20 @@ Preliminary discussions with the customer have yielded a draft specification tha
     4. ✓ enrichment with keyword data,
     5. ✓ design of administrative interface.
 4. Milestone (3 weeks, to 2016-07-07):
-    1. polishing of search frontend with real data,
+    1. ✓ polishing of search frontend with real data,
     2. polishing of administrative interface,
     2. improvement of keyword extraction by comparison to manual extractions,
     3. improvement of search in response to internal QA,
-    4. integration of a clickstream analysis tool.
+
 5. Milestone (3 weeks, to 2016-07-28):
     1. beta test with external users,
-    2. analysis of clickstream data,
-    3. correction of errors and inefficiencies,
-    4. handoff to maintenance team if necessary.
+    2. correction of errors and inefficiencies,
+    3. handoff to maintenance team if necessary.
 
 Mid-term presentation: nA
-Final presentation: probably 2016-07-29
+Final presentation: probably 2016-07-18 9:00
+
+Idea of integrating a clickstream-analysis-tool deleted from milestones due to time-issues.
 
 Depending on the number of intermediate presentations we will be held to hold, the boundaries between the milestones may move by a few days. The ensuing milestone will need to be completed faster to make up for the delay. Such fluctuations should be expected.
 
